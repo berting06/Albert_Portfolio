@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albert Fiel — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">AF<span class="dot">.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-wrapper">
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-title"><span class="typed-text" id="typedText"></span><span class="cursor">|</span></h1>
+                <p class="hero-subtitle">Data Operations Professional with 6+ years of working experience</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#projects" class="btn btn-outline">View My Work</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="profile.png" alt="Albert Fiel">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-animate>About Me</h2>
+            <div class="about-grid" data-animate>
+                <div class="about-text">
+                    <p>
+                        Detail-oriented <strong>Data Operations professional</strong> with 6+ years of experience,
+                        known for adaptability, resourcefulness, and a strong problem-solving mindset. I bring a
+                        proactive approach to learning, perform well in fast-paced environments, and consistently
+                        deliver accurate, efficient, and high-quality results.
+                    </p>
+                    <p>
+                        With a background in <strong>Information Systems</strong> and a track record as a top
+                        performer above 95% for eight consecutive months, I combine technical expertise with keen
+                        analytical skills to transform raw data into reliable, actionable insights.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="6">6</span>+
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="25">0</span>+
+                            <span class="stat-label">Documents Processed Daily</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="95">0</span>%
+                            <span class="stat-label">Performance Rating</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="2">0</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-details">
+                    <div class="detail-card">
+                        <div class="detail-icon">📍</div>
+                        <h4>Location</h4>
+                        <p>Las Piñas City 1747</p>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">🎓</div>
+                        <h4>Education</h4>
+                        <p>BS Information Systems</p>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">📧</div>
+                        <h4>Email</h4>
+                        <p>fielalbert20@gmail.com</p>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">📱</div>
+                        <h4>Phone</h4>
+                        <p>+63 976 507 4313</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-animate>Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-animate>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-badge">7 Months</span>
+                        <h3>Transcription Specialist</h3>
+                        <p class="company">CiviCom Pacific Corp — Alabang, Muntinlupa</p>
+                        <span class="timeline-date">June 2025 – January 2026</span>
+                        <ul>
+                            <li>Delivered 20–50 accurate, well-formatted business transcriptions daily (15 seconds–15 minutes per file), consistently meeting client quality standards.</li>
+                            <li>Executed regulatory-level identity verification using FINRA BrokerCheck and SEC IAPD databases to ensure compliance and prevent data discrepancies.</li>
+                            <li>Validated financial terminology, market tickers, and investment references to ensure transcription accuracy.</li>
+                            <li>Maintained a 30-minute average turnaround time, consistently meeting daily productivity targets.</li>
+                            <li>Coordinated 3–5 professional emails daily with U.S.-based wholesalers to clarify instructions, follow up on missing details, and deliver system-generated reports accurately and on time.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-animate>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-badge">4 Years 4 Months</span>
+                        <h3>Business Process Associate - Senior</h3>
+                        <p class="company">AMDATEX Las Piñas Services Inc. (ADEC Innovations) — Alabang, Muntinlupa</p>
+                        <span class="timeline-date">January 2021 – May 2025</span>
+                        <ul>
+                            <li>Processed 15–25 high-volume Word Processing requests daily, including rush tasks with 5–10-minute turnaround, while maintaining accuracy and meeting service-level agreements.</li>
+                            <li>Extracted and validated structured data from U.S. real estate and land title documents, entering it into an internal CRM system for accurate record keeping.</li>
+                            <li>Captured critical fields (document numbers, dates, ownership, title vesting, beneficiaries, easements, legal descriptions) to ensure data integrity.</li>
+                            <li>Achieved top performer ratings above 95% for eight consecutive months, based on productivity volume and quality metrics in a fast-paced, compliance-driven environment.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-animate>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-badge">2 Years 3 Months</span>
+                        <h3>Information Technology Clerk</h3>
+                        <p class="company">Jerome MCLE Corporation</p>
+                        <span class="timeline-date">January 2018 – April 2020</span>
+                        <ul>
+                            <li>Managed digital and physical records, schedules, and documentation.</li>
+                            <li>Provided basic technical support including system troubleshooting and device setup.</li>
+                            <li>Supported internal operations and data organization tasks.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-animate>Skills & Certifications</h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-animate>
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        Data & Analytics
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Processing</span>
+                        <span class="skill-tag">Data Validation</span>
+                        <span class="skill-tag">Data Research</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Database Management</span>
+                        <span class="skill-tag">Advanced Excel</span>
+                        <span class="skill-tag">AI Prompting</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate>
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M20 12a8 8 0 0 0-8-8v8h8z"/></svg>
+                        AI Tools
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">ChatGPT</span>
+                        <span class="skill-tag">Gemini</span>
+                        <span class="skill-tag">Claude Code</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate>
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        Tools & Platforms
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Salesforce CRM</span>
+                        <span class="skill-tag">Microsoft Excel</span>
+                        <span class="skill-tag">FINRA BrokerCheck</span>
+                        <span class="skill-tag">SEC IAPD</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate>
+                    <h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                        Professional Skills
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Transcription</span>
+                        <span class="skill-tag">Email Support</span>
+                        <span class="skill-tag">Problem Analysis (RCA)</span>
+                        <span class="skill-tag">Compliance</span>
+                    </div>
+                </div>
+            </div>
+            <div class="certifications" data-animate>
+                <h3>Certifications</h3>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                        </div>
+                        <h4>Civil Service Eligible – Professional</h4>
+                        <p class="cert-issuer">Civil Service Commission</p>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h4>SQL for Data Analysis</h4>
+                        <p class="cert-issuer">SkillUp</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-animate>Education</h2>
+            <div class="education-grid">
+                <div class="edu-card" data-animate>
+                    <div class="edu-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+                    </div>
+                    <h3>Bachelor of Science in Information Systems</h3>
+                    <p class="edu-school">Dr. Filemon C. Aguilar Memorial College of Las Piñas</p>
+                </div>
+                <div class="edu-card" data-animate>
+                    <div class="edu-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                    </div>
+                    <h3>Technical-Vocational</h3>
+                    <p class="edu-school">Dr. Filemon C. Aguilar Information Technology Training Institute</p>
+                    <div class="edu-details">
+                        <span class="edu-detail-tag">Computer Programming</span>
+                        <span class="edu-detail-tag">Hardware Servicing NCII</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-animate>Skills In Action</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-animate>
+                    <div class="project-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Semi-Automated Data Tasks</h3>
+                    <p class="project-desc">Using Excel Macros and AI-assisted workflows to streamline repetitive data entry, document processing, and report generation — reducing manual effort and turnaround time.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Excel Macros</span>
+                        <span class="project-tag">AI-Assisted Workflows</span>
+                        <span class="project-tag">Process Improvement</span>
+                    </div>
+                </div>
+                <div class="project-card" data-animate>
+                    <div class="project-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    </div>
+                    <h3>Data Research &amp; Verification</h3>
+                    <p class="project-desc">Cross-referencing regulatory databases (FINRA BrokerCheck, SEC IAPD) to validate identities, verify credentials, and ensure compliance — handling 20–50+ verifications daily with high accuracy.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">FINRA BrokerCheck</span>
+                        <span class="project-tag">SEC IAPD</span>
+                        <span class="project-tag">Data Validation</span>
+                    </div>
+                </div>
+                <div class="project-card" data-animate>
+                    <div class="project-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    </div>
+                    <h3>Future Goals</h3>
+                    <p class="project-desc">Actively working toward building interactive data dashboards and fully automated workflow pipelines — expanding from AI-assisted semi-automation into end-to-end solutions.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Data Visualization</span>
+                        <span class="project-tag">Full Automation</span>
+                        <span class="project-tag">Learning in Progress</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="opportunities">
+        <div class="container">
+            <div class="opportunities-card" data-animate>
+                <div class="opportunities-content">
+                    <h3>I'm Open to Opportunities</h3>
+                    <p>Whether it's an internship (paid or unpaid), a tech-focused role, or a collaborative project — I'm eager to learn, contribute, and grow.</p>
+                </div>
+                <div class="opportunities-tags">
+                    <span class="opp-tag">Internships</span>
+                    <span class="opp-tag">Tech Roles</span>
+                    <span class="opp-tag">Data Analysis</span>
+                    <span class="opp-tag">IT Support</span>
+                    <span class="opp-tag">Collaborative Projects</span>
+                    <span class="opp-tag">Remote / On-site</span>
+                </div>
+                <a href="#contact" class="btn btn-primary">Let's Connect</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-animate>Get In Touch</h2>
+            <div class="contact-wrapper" data-animate>
+                <div class="contact-info">
+                    <h3>Let's connect!</h3>
+                    <p>I'm open to opportunities in data operations, transcription, and data processing.
+                       Don't hesitate to reach out.</p>
+                    <div class="contact-links">
+                        <a href="mailto:fielalbert20@gmail.com" class="contact-link-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>fielalbert20@gmail.com</span>
+                        </a>
+                        <a href="tel:+639765074313" class="contact-link-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+63 976 507 4313</span>
+                        </a>
+                        <div class="contact-link-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Las Piñas City 1747</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" action="https://formsubmit.co/fielalbert20@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New message from your portfolio!">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" style="display:none">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Albert Fiel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
